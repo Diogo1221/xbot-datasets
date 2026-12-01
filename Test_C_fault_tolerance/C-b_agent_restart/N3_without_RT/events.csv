@@ -1,0 +1,29 @@
+t_wall,t_mono,event,detail
+1794250908.0195,6656.6042,start,mode=n3 outdir=logs/N_tests/n3_20261109_190148
+1794250908.0943,6656.6791,ws_ok,
+1794250909.6019,6658.1867,capture_started,
+1794250910.3461,6658.9308,walk_on,vx=0.2 c=1.0
+1794250940.3816,6688.9663,rep,1
+1794250940.4251,6689.0098,agent_kill,pid=1185 sched=pid 1185's current scheduling policy: SCHED_FIFO | pid 1185's current scheduling priority: 40
+1794250940.4584,6689.0432,agent_down,old_pid=1185
+1794250946.4177,6695.0025,agent_up,pid=10364 sched=pid 10364's current scheduling policy: SCHED_OTHER | pid 10364's current scheduling priority: 0 after=5.96s
+1794251000.4502,6749.0349,rep,2
+1794251000.4827,6749.0674,agent_kill,pid=10364 sched=pid 10364's current scheduling policy: SCHED_OTHER | pid 10364's current scheduling priority: 0
+1794251000.5094,6749.0941,agent_down,old_pid=10364
+1794251006.4643,6755.0490,agent_up,pid=10579 sched=pid 10579's current scheduling policy: SCHED_OTHER | pid 10579's current scheduling priority: 0 after=5.95s
+1794251060.5127,6809.0974,rep,3
+1794251060.5559,6809.1406,agent_kill,pid=10579 sched=pid 10579's current scheduling policy: SCHED_OTHER | pid 10579's current scheduling priority: 0
+1794251060.5885,6809.1732,agent_down,old_pid=10579
+1794251066.4372,6815.0219,agent_up,pid=10794 sched=pid 10794's current scheduling policy: SCHED_OTHER | pid 10794's current scheduling priority: 0 after=5.85s
+1794251120.5765,6869.1612,rep,4
+1794251120.6212,6869.2059,agent_kill,pid=10794 sched=pid 10794's current scheduling policy: SCHED_OTHER | pid 10794's current scheduling priority: 0
+1794251120.6542,6869.2390,agent_down,old_pid=10794
+1794251126.3926,6874.9773,agent_up,pid=11008 sched=pid 11008's current scheduling policy: SCHED_OTHER | pid 11008's current scheduling priority: 0 after=5.74s
+1794251180.6475,6929.2322,rep,5
+1794251180.6889,6929.2736,agent_kill,pid=11008 sched=pid 11008's current scheduling policy: SCHED_OTHER | pid 11008's current scheduling priority: 0
+1794251180.7189,6929.3036,agent_down,old_pid=11008
+1794251186.4132,6934.9980,agent_up,pid=11219 sched=pid 11219's current scheduling policy: SCHED_OTHER | pid 11219's current scheduling priority: 0 after=5.69s
+1794251242.4693,6991.0540,stop_sent,cmd_vel=0 joint_walk=off IDLE loopback=off
+1794251244.4939,6993.0786,tcpdump_loss,eth0: 0 dropped by kernel
+1794251244.4940,6993.0788,tcpdump_loss,tap_w5500: 0 dropped by kernel
+1794251244.4941,6993.0788,end,

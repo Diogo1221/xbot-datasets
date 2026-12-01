@@ -1,0 +1,9 @@
+t_wall,t_mono,event,detail
+1794250151,5899.3119,start,mode=n1 outdir=logs/N_tests/n1_20261109_184910
+1794250151,5899.3787,ws_ok,
+1794250152,5900.8816,capture_start,
+1794250153,5901.6269,walk_on,vx=0.2 c=1.0
+1794250876,6624.2505,stop_sent,cmd_vel=0 joint_walk=off IDLE loopback=off
+1794250878,6626.2911,tcpdump_loss,eth0: 0 dropped by kernel
+1794250878,6626.2913,tcpdump_loss,tap_w5500: 0 dropped by kernel
+1794250878,6626.2913,end,

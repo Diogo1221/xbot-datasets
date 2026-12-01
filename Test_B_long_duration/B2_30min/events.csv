@@ -1,0 +1,18 @@
+t_wall,t_mono,event,detail
+1794332431.5423,1449.2224,start,mode=t2 outdir=logs/N_tests/t2_20261110_174031
+1794332431.6238,1449.3039,ws_ok,
+1794332433.1294,1450.8095,capture_started,
+1794332435.1311,1452.8112,logger_started,logs/T2/T2_2026-11-10_17-40-33.csv
+1794332435.8774,1453.5575,walk_on,vx=0.2 c=1.0
+1794332450.9982,1468.6782,check,[C0 t=    15s 17:40:50] load=6.1 | ping 8/8 | rx eth0=nan tap=nan pkt/s | agent SCHED_FIFO | tcpdump 2/2 5 MB | log: conn 8/8 heap 25.0-25.0 kB uptime_reset=0 aggregator_loss(rel)=0.00-0.00% mov_j1=0.26 rad | ws+317 | OK
+1794332752.3358,1770.0159,check,[C1 t=   315s 17:45:52] load=4.5 | ping 7/8 | rx eth0=1554 tap=201 pkt/s | agent SCHED_FIFO | tcpdump 2/2 97 MB | log: conn 8/8 heap 25.0-25.0 kB uptime_reset=0 aggregator_loss(rel)=0.42-1.03% mov_j1=0.25 rad | ws+4783 | ALERTS: no_ping:L1_BOT
+1794333051.7324,2069.4125,check,[C2 t=   616s 17:50:51] load=4.6 | ping 8/8 | rx eth0=1553 tap=201 pkt/s | agent SCHED_FIFO | tcpdump 2/2 188 MB | log: conn 8/8 heap 25.0-25.0 kB uptime_reset=0 aggregator_loss(rel)=0.40-1.06% mov_j1=0.26 rad | ws+4763 | OK
+1794333351.0706,2368.7506,check,[C3 t=   915s 17:55:51] load=4.2 | ping 8/8 | rx eth0=1553 tap=201 pkt/s | agent SCHED_FIFO | tcpdump 2/2 279 MB | log: conn 8/8 heap 25.0-25.0 kB uptime_reset=0 aggregator_loss(rel)=0.39-1.11% mov_j1=0.25 rad | ws+4739 | OK
+1794333651.4447,2669.1248,check,[C4 t=  1215s 18:00:51] load=4.0 | ping 8/8 | rx eth0=1554 tap=201 pkt/s | agent SCHED_FIFO | tcpdump 2/2 371 MB | log: conn 8/8 heap 25.0-25.0 kB uptime_reset=0 aggregator_loss(rel)=0.39-1.11% mov_j1=0.26 rad | ws+4777 | OK
+1794333951.7874,2969.4675,check,[C5 t=  1516s 18:05:51] load=5.4 | ping 8/8 | rx eth0=1554 tap=201 pkt/s | agent SCHED_FIFO | tcpdump 2/2 462 MB | log: conn 8/8 heap 25.0-25.0 kB uptime_reset=0 aggregator_loss(rel)=0.39-1.12% mov_j1=0.26 rad | ws+4768 | OK
+1794334231.1071,3248.7871,check,[FINAL t=  1795s 18:10:31] load=4.4 | ping 8/8 | rx eth0=1554 tap=201 pkt/s | agent SCHED_FIFO | tcpdump 2/2 547 MB | log: conn 8/8 heap 25.0-25.0 kB uptime_reset=0 aggregator_loss(rel)=0.38-1.15% mov_j1=0.26 rad | ws+4446 | OK
+1794334238.2415,3255.9216,stop_sent,cmd_vel=0 joint_walk=off IDLE loopback=off
+1794334240.2788,3257.9588,tcpdump_loss,eth0: 0 dropped by kernel
+1794334240.2790,3257.9590,tcpdump_loss,tap_w5500: 0 dropped by kernel
+1794334240.3541,3258.0342,state_log_copied,T2_2026-11-10_17-40-33.csv
+1794334240.3543,3258.0344,end,

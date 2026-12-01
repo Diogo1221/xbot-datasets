@@ -1,0 +1,33 @@
+elapsed_s,event,board,gap_s,note
+23.02,blip,L1_TOP,1.505,
+35.59,blip,L4_TOP,1.162,
+55.06,blip,L2_TOP,0.47,
+55.06,blip,L3_TOP,0.31,
+108.12,blip,L2_TOP,1.501,
+110.12,CLEANUP,,,Micro-ROS: Cleaning Up...
+111.98,blip,L4_TOP,1.505,
+112.28,blip,L3_TOP,1.504,
+114.51,blip,L1_TOP,0.948,
+123.46,TEARDOWN,L2_TOP,14.834,
+145.09,blip,L1_TOP,1.506,
+145.22,blip,L3_TOP,0.424,
+146.34,blip,L2_TOP,1.502,
+147.09,CLEANUP,,,Micro-ROS: Cleaning Up...
+148.3,blip,L3_TOP,1.507,
+151.29,blip,L3_TOP,0.488,
+152.0,blip,L4_TOP,1.508,
+152.34,blip,L2_TOP,1.504,
+159.42,TEARDOWN,L1_TOP,13.831,
+200.36,CLEANUP,,,Micro-ROS: Cleaning Up...
+207.21,blip,L1_TOP,1.496,
+209.21,CLEANUP,,,Micro-ROS: Cleaning Up...
+210.03,blip,L4_TOP,1.504,
+210.33,blip,L3_TOP,1.503,
+210.37,blip,L2_TOP,1.503,
+215.79,blip,L2_TOP,0.928,
+215.79,blip,L3_TOP,0.972,
+216.03,blip,L4_TOP,1.501,
+237.41,TEARDOWN,L1_TOP,29.706,
+257.35,blip,L1_TOP,1.5,
+268.02,blip,L2_TOP,1.12,
+268.35,blip,L1_TOP,0.502,

@@ -1,0 +1,11 @@
+restart_k,event,t_s,n_procs
+1,kill,17.6717,4
+1,respawned,23.9862,4
+2,kill,42.6548,4
+2,respawned,48.9682,4
+3,kill,67.5048,4
+3,respawned,73.872,4
+4,kill,92.5936,4
+4,respawned,98.8775,4
+5,kill,117.5739,4
+5,respawned,123.9216,4

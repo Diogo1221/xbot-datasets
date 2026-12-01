@@ -1,0 +1,16 @@
+t_wall,t_mono,event,detail
+1794252272.8896,8021.4743,start,mode=n2r outdir=logs/N_tests/n2r_20261109_192432
+1794252272.9542,8021.5389,ws_ok,
+1794252274.4576,8023.0423,capture_started,
+1794252275.2024,8023.7871,walk_on,vx=0.2 c=1.0
+1794252275.2024,8023.7872,stage,B_hardware_start
+1794252336.0173,8084.6021,walk_off,
+1794252336.0175,8084.6022,stage,B_hardware_end
+1794252339.0992,8087.6839,loopback,1
+1794252340.3429,8088.9276,walk_on,vx=0.2 c=1.0
+1794252340.3429,8088.9277,stage,A_loopback_start
+1794252400.4170,8149.0017,stage,A_loopback_end
+1794252402.1619,8150.7466,stop_sent,cmd_vel=0 joint_walk=off IDLE loopback=off
+1794252404.1907,8152.7754,tcpdump_loss,eth0: 0 dropped by kernel
+1794252404.1909,8152.7756,tcpdump_loss,tap_w5500: 0 dropped by kernel
+1794252404.1909,8152.7756,end,
